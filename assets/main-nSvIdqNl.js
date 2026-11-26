@@ -113,13 +113,15 @@ import"./style-CSXIk-s3.js";var e=`/PatoCreators-Events/assets/pato-DgRtRxqQ.png
       <img src="${e}" class="base" width="40" height="40">
       <span>PatoCreators</span>
     </a>
+
     <ul class="nav-links">
       <li><a href="#about">¿Qué hacemos?</a></li>
-      <li><a href="#recomendations">Recomendaciones</a></li>
+      <!-- <li><a href="#recomendations">Recomendaciones</a></li> -->
       <li><a href="#colabs">Colaboradores</a></li>
       <li><a href="download.html" class="nav-special">Descarga</a></li>
       <li><a href="tos.html" class="nav-special">ToS</a></li>
     </ul>
+
   </div>
 </nav>
 
