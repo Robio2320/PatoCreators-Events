@@ -2,7 +2,7 @@ import './style.css'
 document.querySelector('#app').innerHTML = `
 
 <div style="max-width: 800px; margin: 0 auto; padding: 60px 20px;">
-    <a href="/" style="color: var(--accent); text-decoration: none; font-size: 15px; font-family: var(--mono);">
+    <a href="./" style="color: var(--accent); text-decoration: none; font-size: 15px; font-family: var(--mono);">
         ← Volver al inicio
     </a>
 

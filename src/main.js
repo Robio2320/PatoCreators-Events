@@ -117,13 +117,15 @@ document.querySelector('#app').innerHTML = `
       <img src="${patoImg}" class="base" width="40" height="40">
       <span>PatoCreators</span>
     </a>
+
     <ul class="nav-links">
       <li><a href="#about">¿Qué hacemos?</a></li>
-      <li><a href="#recomendations">Recomendaciones</a></li>
+      <!-- <li><a href="#recomendations">Recomendaciones</a></li> -->
       <li><a href="#colabs">Colaboradores</a></li>
       <li><a href="download.html" class="nav-special">Descarga</a></li>
       <li><a href="tos.html" class="nav-special">ToS</a></li>
     </ul>
+
   </div>
 </nav>
 
