@@ -32,7 +32,7 @@ document.querySelector('#app').innerHTML = `
   </div>
 </section>
 
-<section id="recomendations">
+<!-- <section id="recomendations">
   <h2>Recomendaciones</h2>
   <div class="cards-container">
 
@@ -52,7 +52,7 @@ document.querySelector('#app').innerHTML = `
 
       </div>
     </div>
-</section>
+</section> -->
 
 <section id="colabs">
   <h2> Colaboradores </h2>
