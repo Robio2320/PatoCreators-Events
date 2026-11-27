@@ -2,13 +2,17 @@ import './style.css'
 import patoImg from './assets/pato.png'
 import logoImg from './assets/logo.png'
 
+import collab1 from './assets/nuujaSeal.gif'
+import collab2 from './assets/darknessSeal.gif'
+import collab3 from './assets/koroblesSeal.gif'
+
 document.querySelector('#app').innerHTML = `
 <section id="pato">
   <div class="hero">
-    <img src="${patoImg}" class="logo">
+    <img src="${logoImg}" class="logo">
   </div>
   <div>
-    <h1>PatoCreators</h1>
+  <!--  <h1>PatoCreators</h1> -->
   </div>
 </section>
 
@@ -17,7 +21,7 @@ document.querySelector('#app').innerHTML = `
   <div class="cards-container">
     <div class="card">
       <div class="card-image">
-        <img src="src/assets/logo.png" alt="">
+        <!-- <img src= "${logoImg}" alt=""> -->
       </div>
       <div class="card-content">
         <h3>Eventos</h3>
@@ -38,7 +42,7 @@ document.querySelector('#app').innerHTML = `
 
       <div class="card">
         <div class="card-image">
-        <img src="src/assets/lumeservers.webp" alt="">
+        <img src="./src/assets/lumeservers.webp" alt="">
       </div>
 
       <div class="card-content">
@@ -60,17 +64,17 @@ document.querySelector('#app').innerHTML = `
 
     <div class="member">
       <div class="card-image">
-          <img src="src/assets/seal.gif" alt="">
+          <img src="${collab1}" alt="">
       </div>
       <div class="card-content">
-        <h3>Nuuja</h3>
+        <h3>Nuujas</h3>
         <div class="card-stats">ingresar la descripcion aqui</div>
       </div>
     </div>
 
     <div class="member">
       <div class="card-image">
-          <img src="src/assets/si.gif" alt="">
+          <img src="${collab2}" alt="">
       </div>
       <div class="card-content">
         <h3>Darknesshade</h3>
@@ -80,7 +84,7 @@ document.querySelector('#app').innerHTML = `
 
     <div class="member">
       <div class="card-image">
-          <img src="src/assets/test.gif" alt="">
+          <img src="${collab3}" alt="">
       </div>
       <div class="card-content">
         <h3>KoRobles</h3>
@@ -96,7 +100,7 @@ document.querySelector('#app').innerHTML = `
     <img src="${logoImg}" class="base" height="75px">
       <div class="links">
         <ul>
-          <a href="https://discord.com/invite/vURrhnHTSV" target="_blank"> 
+          <a href="https://discord.gg/9EdFnERsxF" target="_blank"> 
             Discord
           </a>
         </ul>
