@@ -13,7 +13,7 @@ import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoC
   <div class="cards-container">
     <div class="card">
       <div class="card-image">
-        <img src= "${t}" alt="">
+        <!-- <img src= "${t}" alt=""> -->
       </div>
       <div class="card-content">
         <h3>Eventos</h3>
@@ -59,7 +59,7 @@ import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoC
           <img src="${n}" alt="">
       </div>
       <div class="card-content">
-        <h3>Nuuja</h3>
+        <h3>Nuujas</h3>
         <div class="card-stats">ingresar la descripcion aqui</div>
       </div>
     </div>
