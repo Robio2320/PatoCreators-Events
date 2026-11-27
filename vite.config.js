@@ -1,16 +1,23 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-    // Cambia esto por el nombre exacto de tu repositorio en GitHub
     base: '/PatoCreators-Events/',
-
-    // Como tienes varias páginas HTML (download.html, tos.html), inclúyelas aquí:
     build: {
         rollupOptions: {
             input: {
                 main: 'index.html',
                 download: 'download.html',
                 tos: 'tos.html',
+            },
+            output: {
+                entryFileNames: 'js/[name].js',
+                chunkFileNames: 'js/chunks/[name].js',
+                assetFileNames: (assetInfo) => {
+                    if (assetInfo.name && assetInfo.name.endsWith('.css')) {
+                        return 'css/[name][extname]'
+                    }
+                    return 'assets/[name][extname]'
+                },
             },
         },
     },
