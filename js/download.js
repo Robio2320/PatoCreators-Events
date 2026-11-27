@@ -1,4 +1,4 @@
-import"./style-CSXIk-s3.js";document.querySelector(`#app`).innerHTML=`
+import"./chunks/style.js";document.querySelector(`#app`).innerHTML=`
 
 <div class = "Ldownload">
     <a href="./" style="color: var(--accent); text-decoration: none; font-size: 15px; font-family: var(--mono);">

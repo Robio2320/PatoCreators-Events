@@ -1,4 +1,4 @@
-import"./style-CSXIk-s3.js";var e=`/PatoCreators-Events/assets/pato-DgRtRxqQ.png`,t=`/PatoCreators-Events/assets/logo-lrXnTlqJ.png`;document.querySelector(`#app`).innerHTML=`
+import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoCreators-Events/assets/logo.png`;document.querySelector(`#app`).innerHTML=`
 <section id="pato">
   <div class="hero">
     <img src="${e}" class="logo">
