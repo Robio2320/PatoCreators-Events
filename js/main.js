@@ -4,7 +4,7 @@ import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoC
     <img src="${t}" class="logo">
   </div>
   <div>
-    <h1>PatoCreators</h1>
+  <!--  <h1>PatoCreators</h1> -->
   </div>
 </section>
 
@@ -92,7 +92,7 @@ import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoC
     <img src="${t}" class="base" height="75px">
       <div class="links">
         <ul>
-          <a href="https://discord.com/invite/vURrhnHTSV" target="_blank"> 
+          <a href="https://discord.gg/9EdFnERsxF" target="_blank"> 
             Discord
           </a>
         </ul>
