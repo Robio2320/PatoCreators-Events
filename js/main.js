@@ -1,4 +1,4 @@
-import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoCreators-Events/assets/logo.png`;document.querySelector(`#app`).innerHTML=`
+import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoCreators-Events/assets/logo.png`,n=`/PatoCreators-Events/assets/nuujaSeal.gif`,r=`/PatoCreators-Events/assets/darknessSeal.gif`,i=`/PatoCreators-Events/assets/koroblesSeal.gif`;document.querySelector(`#app`).innerHTML=`
 <section id="pato">
   <div class="hero">
     <img src="${e}" class="logo">
@@ -13,7 +13,7 @@ import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoC
   <div class="cards-container">
     <div class="card">
       <div class="card-image">
-        <img src="src/assets/logo.png" alt="">
+        <img src= "${t}" alt="">
       </div>
       <div class="card-content">
         <h3>Eventos</h3>
@@ -34,7 +34,7 @@ import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoC
 
       <div class="card">
         <div class="card-image">
-        <img src="src/assets/lumeservers.webp" alt="">
+        <img src="./src/assets/lumeservers.webp" alt="">
       </div>
 
       <div class="card-content">
@@ -56,7 +56,7 @@ import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoC
 
     <div class="member">
       <div class="card-image">
-          <img src="src/assets/seal.gif" alt="">
+          <img src="${n}" alt="">
       </div>
       <div class="card-content">
         <h3>Nuuja</h3>
@@ -66,7 +66,7 @@ import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoC
 
     <div class="member">
       <div class="card-image">
-          <img src="src/assets/si.gif" alt="">
+          <img src="${r}" alt="">
       </div>
       <div class="card-content">
         <h3>Darknesshade</h3>
@@ -76,7 +76,7 @@ import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoC
 
     <div class="member">
       <div class="card-image">
-          <img src="src/assets/test.gif" alt="">
+          <img src="${i}" alt="">
       </div>
       <div class="card-content">
         <h3>KoRobles</h3>
