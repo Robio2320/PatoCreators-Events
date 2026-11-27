@@ -1,7 +1,7 @@
 import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoCreators-Events/assets/logo.png`,n=`/PatoCreators-Events/assets/nuujaSeal.gif`,r=`/PatoCreators-Events/assets/darknessSeal.gif`,i=`/PatoCreators-Events/assets/koroblesSeal.gif`;document.querySelector(`#app`).innerHTML=`
 <section id="pato">
   <div class="hero">
-    <img src="${e}" class="logo">
+    <img src="${t}" class="logo">
   </div>
   <div>
     <h1>PatoCreators</h1>
