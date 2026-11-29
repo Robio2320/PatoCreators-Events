@@ -1,4 +1,5 @@
 import './style.css'
+import './waterEffect.js'
 import patoImg from './assets/pato.png'
 import logoImg from './assets/logo.png'
 
@@ -11,9 +12,11 @@ document.querySelector('#app').innerHTML = `
   <div class="hero">
     <img src="${logoImg}" class="logo">
   </div>
+
   <div>
   <!--  <h1>PatoCreators</h1> -->
   </div>
+
 </section>
 
 <section id="about">
@@ -97,21 +100,8 @@ document.querySelector('#app').innerHTML = `
 
 <footer id="footer-site">
   <div class="footer-content-l">
-    <img src="${logoImg}" class="base" height="75px">
-      <div class="links">
-        <ul>
-          <a href="https://discord.gg/9EdFnERsxF" target="_blank"> 
-            Discord
-          </a>
-        </ul>
-      </div>
-  </div>
-
-  <div class="footer-content-r">
-      <div class="links">
-        <ul>
-        </ul>
-      </div>
+    <img src="${logoImg}" class="base" height="75px" alt="PatoCreators">
+    <a class="footer-button" href="https://discord.gg/9EdFnERsxF" target="_blank" rel="noopener noreferrer">Discord</a>
   </div>
 </footer>
 
@@ -122,10 +112,15 @@ document.querySelector('#app').innerHTML = `
       <span>PatoCreators</span>
     </a>
 
-    <ul class="nav-links">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="site-navigation">
       <li><a href="#about">¿Qué hacemos?</a></li>
       <!-- <li><a href="#recomendations">Recomendaciones</a></li> -->
       <li><a href="#colabs">Colaboradores</a></li>
+      
       <li><a href="download.html" class="nav-special">Descarga</a></li>
       <li><a href="tos.html" class="nav-special">ToS</a></li>
     </ul>
@@ -134,6 +129,25 @@ document.querySelector('#app').innerHTML = `
 </nav>
 
 `
+
+const navToggle = document.querySelector('.nav-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+navToggle.addEventListener('click', () => {
+  const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+  navToggle.setAttribute('aria-expanded', String(!isExpanded));
+  navToggle.setAttribute('aria-label', isExpanded ? 'Abrir menú' : 'Cerrar menú');
+  navLinks.classList.toggle('is-open', !isExpanded);
+});
+
+navLinks.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    navToggle.setAttribute('aria-expanded', 'false');
+    navToggle.setAttribute('aria-label', 'Abrir menú');
+    navLinks.classList.remove('is-open');
+  });
+});
+
 const targetCards = document.querySelectorAll('.card, .member');
 targetCards.forEach(card => {
   card.addEventListener('mousemove', (e) => {

@@ -1,4 +1,6 @@
 import './style.css'
+import './waterEffect.js'
+
 document.querySelector('#app').innerHTML = `
 
 <div style="max-width: 800px; margin: 0 auto; padding: 60px 20px;">

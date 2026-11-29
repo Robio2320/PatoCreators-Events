@@ -1,4 +1,6 @@
 import './style.css'
+import './waterEffect.js'
+
 document.querySelector('#app').innerHTML = `
 
 <div class = "Ldownload">
@@ -26,9 +28,11 @@ document.querySelector('#app').innerHTML = `
             <div class="card-content">
                 <h3>PatoLauncher Windows x64</h3>
                 <p>Descarga del launcher para Windows</p>
+
                 <ul class="Dbutton">
                     <li><a href="" class="boton">Descargar</a></li>
                 </ul>
+                
             </div>
         </div>
 
