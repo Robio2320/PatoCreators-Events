@@ -1,4 +1,4 @@
-import"./chunks/style.js";document.querySelector(`#app`).innerHTML=`
+import"./chunks/waterEffect.js";document.querySelector(`#app`).innerHTML=`
 
 <div class = "Ldownload">
     <a href="./" style="color: var(--accent); text-decoration: none; font-size: 15px; font-family: var(--mono);">
@@ -25,9 +25,11 @@ import"./chunks/style.js";document.querySelector(`#app`).innerHTML=`
             <div class="card-content">
                 <h3>PatoLauncher Windows x64</h3>
                 <p>Descarga del launcher para Windows</p>
+
                 <ul class="Dbutton">
                     <li><a href="" class="boton">Descargar</a></li>
                 </ul>
+                
             </div>
         </div>
 

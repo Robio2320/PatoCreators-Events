@@ -1,11 +1,13 @@
-import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoCreators-Events/assets/logo.png`,n=`/PatoCreators-Events/assets/nuujaSeal.gif`,r=`/PatoCreators-Events/assets/darknessSeal.gif`,i=`/PatoCreators-Events/assets/koroblesSeal.gif`;document.querySelector(`#app`).innerHTML=`
+import"./chunks/waterEffect.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoCreators-Events/assets/logo.png`,n=`/PatoCreators-Events/assets/nuujaSeal.gif`,r=`/PatoCreators-Events/assets/darknessSeal.gif`,i=`/PatoCreators-Events/assets/koroblesSeal.gif`;document.querySelector(`#app`).innerHTML=`
 <section id="pato">
   <div class="hero">
     <img src="${t}" class="logo">
   </div>
+
   <div>
   <!--  <h1>PatoCreators</h1> -->
   </div>
+
 </section>
 
 <section id="about">
@@ -89,21 +91,8 @@ import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoC
 
 <footer id="footer-site">
   <div class="footer-content-l">
-    <img src="${t}" class="base" height="75px">
-      <div class="links">
-        <ul>
-          <a href="https://discord.gg/9EdFnERsxF" target="_blank"> 
-            Discord
-          </a>
-        </ul>
-      </div>
-  </div>
-
-  <div class="footer-content-r">
-      <div class="links">
-        <ul>
-        </ul>
-      </div>
+    <img src="${t}" class="base" height="75px" alt="PatoCreators">
+    <a class="footer-button" href="https://discord.gg/9EdFnERsxF" target="_blank" rel="noopener noreferrer">Discord</a>
   </div>
 </footer>
 
@@ -114,10 +103,15 @@ import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoC
       <span>PatoCreators</span>
     </a>
 
-    <ul class="nav-links">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="site-navigation">
       <li><a href="#about">¿Qué hacemos?</a></li>
       <!-- <li><a href="#recomendations">Recomendaciones</a></li> -->
       <li><a href="#colabs">Colaboradores</a></li>
+      
       <li><a href="download.html" class="nav-special">Descarga</a></li>
       <li><a href="tos.html" class="nav-special">ToS</a></li>
     </ul>
@@ -125,4 +119,4 @@ import"./chunks/style.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoC
   </div>
 </nav>
 
-`,document.querySelectorAll(`.card, .member`).forEach(e=>{e.addEventListener(`mousemove`,t=>{let n=e.getBoundingClientRect(),r=(t.clientX-n.left)/n.width-.5,i=(-((t.clientY-n.top)/n.height-.5)*20).toFixed(2),a=(r*20).toFixed(2);e.style.transform=`scale(1.03) rotateX(${i}deg) rotateY(${a}deg)`}),e.addEventListener(`mouseleave`,()=>{e.style.transform=`scale(1) rotateX(0deg) rotateY(0deg)`})});
+`;var a=document.querySelector(`.nav-toggle`),o=document.querySelector(`.nav-links`);a.addEventListener(`click`,()=>{let e=a.getAttribute(`aria-expanded`)===`true`;a.setAttribute(`aria-expanded`,String(!e)),a.setAttribute(`aria-label`,e?`Abrir menú`:`Cerrar menú`),o.classList.toggle(`is-open`,!e)}),o.querySelectorAll(`a`).forEach(e=>{e.addEventListener(`click`,()=>{a.setAttribute(`aria-expanded`,`false`),a.setAttribute(`aria-label`,`Abrir menú`),o.classList.remove(`is-open`)})}),document.querySelectorAll(`.card, .member`).forEach(e=>{e.addEventListener(`mousemove`,t=>{let n=e.getBoundingClientRect(),r=(t.clientX-n.left)/n.width-.5,i=(-((t.clientY-n.top)/n.height-.5)*20).toFixed(2),a=(r*20).toFixed(2);e.style.transform=`scale(1.03) rotateX(${i}deg) rotateY(${a}deg)`}),e.addEventListener(`mouseleave`,()=>{e.style.transform=`scale(1) rotateX(0deg) rotateY(0deg)`})});
