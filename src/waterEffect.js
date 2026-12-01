@@ -1,4 +1,4 @@
-//import backgroundImg from './assets/underwater.jpg'
+import backgroundImg from './assets/bg.jpg'
 
 function loadScript(path) {
   return new Promise((resolve, reject) => {
@@ -18,7 +18,7 @@ async function initWaterEffect() {
     resolution: 512,
     dropRadius: 20,
     perturbance: 0.04,
-    // imageUrl: backgroundImg,
+    imageUrl: backgroundImg,
   });
 }
 

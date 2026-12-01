@@ -1,15 +1,15 @@
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
+  --text: #9ca3af;
+  --text-h: #f3f4f6;
+  --bg: #16171d;
+  --border: #2e303a;
+  --code-bg: #1f2028;
   --accent: #ffff79;
-  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-bg: rgba(192, 132, 252, 0.15);
   --accent-border: rgba(255, 255, 50, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
+  --social-bg: rgba(47, 48, 58, 0.5);
   --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+    rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
 
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
@@ -17,7 +17,7 @@
 
   font: 18px/145% var(--sans);
   letter-spacing: 0.18px;
-  color-scheme: light dark;
+  color-scheme: dark;
   color: var(--text);
   background: var(--bg);
   font-synthesis: none;
@@ -30,27 +30,9 @@
   }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #ffff79;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(255, 255, 50, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-}
-
 body {
-  background-image: url("./assets/bg.jpg");
-  background-size: cover;
-  background-attachment: fixed;
   margin: 0;
+  background: url("./assets/bg.jpg") center / cover fixed no-repeat;
 }
 
 h1,
@@ -80,6 +62,16 @@ h2 {
   @media (max-width: 1024px) {
     font-size: 20px;
   }
+}
+
+h1,
+h2 {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+
+.card h1,
+.card h2 {
+  text-shadow: none;
 }
 
 p {
@@ -274,8 +266,13 @@ ul {
 }
 
 #colabs .cards-container {
-  flex: none;
-  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+  flex: 1 1 auto;
+  /* Mismo espacio superior que el padding del contenedor de #about (32px). */
+  padding: 32px 0 0;
+  max-width: 1200px;
+  align-items: stretch;
 }
 
 .card {
@@ -284,7 +281,7 @@ ul {
   border-radius: 12px;
   flex: 1 1 calc(33.333% - 24px);
   min-width: 300px;
-  max-width: 800px;
+  max-width: 900px;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -301,7 +298,7 @@ ul {
   display: grid;
   align-items: center;
   justify-content: center;
-  padding: 16px 16px 0 16px;
+  padding: 16px 16px 16px;
 }
 
 .card-image img {
@@ -354,6 +351,10 @@ ul {
   box-sizing: border-box;
 }
 
+.stat-box:hover {
+  border-color: var(--accent);
+}
+
 .stat-box strong {
   font-size: 16px;
   color: var(--text-h);
@@ -374,9 +375,11 @@ ul {
   background: var(--code-bg);
   border: 2px solid var(--border);
   border-radius: 12px;
-  flex: 1 1 320px;
+  width: 100%;
   min-width: 0;
-  max-width: 480px;
+  max-width: none;
+  box-sizing: border-box;
+  align-items: stretch;
   display: flex;
   flex-direction: row;
   overflow: hidden;
@@ -385,20 +388,22 @@ ul {
 }
 
 .member .card-image {
-  width: 140px;
-  height: 140px;
+  flex: 0 0 clamp(112px, 24%, 160px);
   flex-shrink: 0;
   background: none;
   display: flex;
   align-items: center;
   justify-content: center;
+  align-self: stretch;
   padding: 16px 0 16px 16px;
+  box-sizing: border-box;
   border-bottom: none;
 }
 
 .member .card-image img {
   width: 100%;
-  height: 100%;
+  height: auto;
+  aspect-ratio: 1;
   object-fit: cover;
   border-radius: 6px;
   border: 2px solid var(--border);
@@ -410,7 +415,14 @@ ul {
   flex-direction: column;
   justify-content: center;
   flex-grow: 1;
-  overflow: hidden;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.member .card-content .card-stats {
+  display: block;
+  line-height: 1.55;
+  color: var(--text);
 }
 
 .member .card-content h3 {
@@ -445,6 +457,24 @@ ul {
   justify-content: space-between;
   min-width: 0;
   margin: 0 auto;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-tos {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.2s;
+}
+
+.footer-tos:hover {
+  color: var(--accent);
 }
 
 .footer-button {
@@ -706,18 +736,17 @@ ul {
   .member {
     min-width: 0;
     width: 100%;
+    max-width: none;
   }
 
   .member .card-image {
-    width: 96px;
-    height: 96px;
+    flex-basis: 112px;
   }
 }
 
 @media (max-width: 420px) {
   .member .card-image {
-    width: 76px;
-    height: 76px;
+    flex-basis: 88px;
     padding-left: 10px;
   }
 

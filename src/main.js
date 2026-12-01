@@ -6,6 +6,9 @@ import logoImg from './assets/logo.png'
 import collab1 from './assets/nuujaSeal.gif'
 import collab2 from './assets/darknessSeal.gif'
 import collab3 from './assets/koroblesSeal.gif'
+import collab4 from './assets/CokeSeal.gif'
+
+
 
 document.querySelector('#app').innerHTML = `
 <section id="pato">
@@ -23,16 +26,38 @@ document.querySelector('#app').innerHTML = `
   <h2>¿Qué hacemos?</h2>
   <div class="cards-container">
     <div class="card">
-      <div class="card-image">
-        <!-- <img src= "${logoImg}" alt=""> -->
-      </div>
+      <!-- <div class="card-image">
+        <!-- <img src= "${logoImg}" alt=""> 
+      </div> -->
       <div class="card-content">
         <h3>Eventos</h3>
         <p>Organización de eventos personalizados en Minecraft con modalidades únicas, plugins propios y configuración avanzada.</p>  
         <div class="card-stats">
-          <div class="stat-box"><strong>Grandes</strong><span>+50 usuarios</span></div>
-          <div class="stat-box"><strong>Pequeños</strong><span>menos de 50 usuarios</span></div>
-          <div class="stat-box"><strong>100+</strong><span>Jugadores</span></div>
+
+          <div class="stat-box">
+            <strong>Nuuterror (Octubre 2024)</strong>
+            <span>Los jugadores fueron encerrados en una cápsula blanca, estos escaparían sin saber que en el exterior, entidades peligrosas se encontraban con el objetivo de eliminarlos, a manos de Nuukhar.</span>
+          </div>
+
+          <div class="stat-box">
+            <strong>KaosLand (Febrero 2025)</strong>
+            <span>Un ser poderoso en búsqueda de un objeto, descubre a una civilización que le estorba, modifica el mundo para complicarles las cosas y quitarlos del camino.</span>
+          </div>
+
+          <div class="stat-box">
+            <strong>Nuuvidad (Diciembre 2025)</strong>
+            <span>Era una navidad cualquiera, espera, el Cringe ha robado todos los regalos y el espíritu navideño!? Rápido jugadores, recuperen la navidad!</span>
+          </div>
+
+          <div class="stat-box">
+            <strong>Bingo (Marzo 2026)</strong>
+            <span>Una competencia entre jugadores, recibieron una tabla y tenían que trabajar en equipos para recolectar la mayor cantidad de puntos.</span>
+          </div>
+
+          <div class="stat-box"><strong>Mortal Fall (Septiembre 2026)</strong><span>Los jugadores fueron sometidos a jugar un juego de plataformas, las cuales se caían aleatoriamente y cada ronda introducía una dificultad.</span></div>
+          
+          <div class="stat-box"><strong>KaosLand 2</strong><span>Proximamente</span></div>
+          
         </div>
       </div>
     </div>
@@ -62,7 +87,7 @@ document.querySelector('#app').innerHTML = `
 </section> -->
 
 <section id="colabs">
-  <h2> Colaboradores </h2>
+  <h2>Colaboradores</h2>
   <div class="cards-container">
 
     <div class="member">
@@ -71,7 +96,7 @@ document.querySelector('#app').innerHTML = `
       </div>
       <div class="card-content">
         <h3>Nuujas</h3>
-        <div class="card-stats">ingresar la descripcion aqui</div>
+        <div class="card-stats">Creador de contenido colombiano dedicado principalmente a transmisiones de videojuegos y casuales. Ha participado con nosotros realizando eventos como NuuTerror, KaosLand (junto con KoRobles), Nuuvidad y Próximamente KaosLand 2 (Junto con KoRobles y Darknesshade).</div>
       </div>
     </div>
 
@@ -81,7 +106,7 @@ document.querySelector('#app').innerHTML = `
       </div>
       <div class="card-content">
         <h3>Darknesshade</h3>
-        <div class="card-stats"> ingresar la descripcion aqui </div>
+        <div class="card-stats">Streamer mexicano inactivo donde subía contenido de Yu-Gi-Oh TCG y videojuegos en general. Actualmente trabaja en PatoCreators y cuenta con nosotros para realizar KaosLand 2 junto con Nuujas y KoRobles.</div>
       </div>
     </div>
 
@@ -91,43 +116,55 @@ document.querySelector('#app').innerHTML = `
       </div>
       <div class="card-content">
         <h3>KoRobles</h3>
-        <div class="card-stats"> ingresar la descripcion aqui  </div>
+        <div class="card-stats">Streamer mexicano inactivo realizando streams de videojuegos variados. Contó con nosotros para realizar KaosLand (Con Nuujas) y KaosLand 2, quien lo realizará junto con Nuujas y Darknesshade.</div>
+      </div>
+    </div>
+
+    <div class="member">
+      <div class="card-image">
+          <img src="${collab4}" alt="">
+      </div>
+      <div class="card-content">
+        <h3>Coke</h3>
+        <div class="card-stats">Futuro creador de contenido peruano, desconocemos el tipo de contenido que quiere realizar. Cuenta con nosotros para realizar un evento en un futuro sin un nombre actualmente.</div>
       </div>
     </div>
 
   </div>
 </section>
 
+<nav class="navbar">
+<div class="nav-container">
+<a href="#" class="nav-logo">
+<img src="${patoImg}" class="base" width="40" height="40">
+<span>PatoCreators</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Abrir menú">
+<span></span><span></span><span></span>
+</button>
+
+<ul class="nav-links" id="site-navigation">
+<li><a href="#about">¿Qué hacemos?</a></li>
+<!-- <li><a href="#recomendations">Recomendaciones</a></li> -->
+<li><a href="#colabs">Colaboradores</a></li>
+
+<li><a href="download.html" class="nav-special">Descarga</a></li>
+</ul>
+
+</div>
+</nav>
+
 <footer id="footer-site">
   <div class="footer-content-l">
-    <img src="${logoImg}" class="base" height="75px" alt="PatoCreators">
+    <div class="footer-brand">
+      <img src="${logoImg}" class="base" height="75px" alt="PatoCreators">
+      <a class="footer-tos" href="tos.html">Terms Of Service</a>
+     <!-- <a class="footer-contact" href="">Contacto</a> -->
+    </div>
     <a class="footer-button" href="https://discord.gg/9EdFnERsxF" target="_blank" rel="noopener noreferrer">Discord</a>
   </div>
 </footer>
-
-<nav class="navbar">
-  <div class="nav-container">
-    <a href="#" class="nav-logo">
-      <img src="${patoImg}" class="base" width="40" height="40">
-      <span>PatoCreators</span>
-    </a>
-
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Abrir menú">
-      <span></span><span></span><span></span>
-    </button>
-
-    <ul class="nav-links" id="site-navigation">
-      <li><a href="#about">¿Qué hacemos?</a></li>
-      <!-- <li><a href="#recomendations">Recomendaciones</a></li> -->
-      <li><a href="#colabs">Colaboradores</a></li>
-      
-      <li><a href="download.html" class="nav-special">Descarga</a></li>
-      <li><a href="tos.html" class="nav-special">ToS</a></li>
-    </ul>
-
-  </div>
-</nav>
-
 `
 
 const navToggle = document.querySelector('.nav-toggle');
