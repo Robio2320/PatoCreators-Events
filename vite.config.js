@@ -10,7 +10,8 @@ export default defineConfig({
                 download: 'download/index.html',
                 privacy: 'privacy/index.html',
                 notFound: '404.html',
-                easterEgg: 'bruh/index.html'
+                easterEgg: 'bruh/index.html',
+                contact: "contact/index.html"
             },
             output: {
                 entryFileNames: 'js/[name].js',
