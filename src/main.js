@@ -8,9 +8,19 @@ import collab2 from './assets/darknessSeal.gif'
 import collab3 from './assets/koroblesSeal.gif'
 import collab4 from './assets/CokeSeal.gif'
 
+const baseUrl = import.meta.env.BASE_URL
+const homePath = new URL(import.meta.env.BASE_URL, window.location.origin).pathname
+const currentPath = window.location.pathname.replace(/\/$/, '') || '/'
+const normalizedHomePath = homePath.replace(/\/$/, '') || '/'
+
+const isHome = currentPath === '/' || currentPath === normalizedHomePath || currentPath === `${normalizedHomePath}/index.html`
+
+if (!isHome) {
+  await import('./not-found.js')
+} else {
 
 
-document.querySelector('#app').innerHTML = `
+  document.querySelector('#app').innerHTML = `
 <section id="pato">
   <div class="hero">
     <img src="${logoImg}" class="logo">
@@ -149,7 +159,7 @@ document.querySelector('#app').innerHTML = `
 <!-- <li><a href="#recomendations">Recomendaciones</a></li> -->
 <li><a href="#colabs">Colaboradores</a></li>
 
-<li><a href="download.html" class="nav-special">Descarga</a></li>
+<li><a href="${baseUrl}download/" class="nav-special">Descarga</a></li>
 </ul>
 
 </div>
@@ -159,44 +169,45 @@ document.querySelector('#app').innerHTML = `
   <div class="footer-content-l">
     <div class="footer-brand">
       <img src="${logoImg}" class="base" height="75px" alt="PatoCreators">
-      <a class="footer-tos" href="tos.html">Terms Of Service</a>
-     <!-- <a class="footer-contact" href="">Contacto</a> -->
+      <a class="footer-privacy" href="${baseUrl}privacy/">Aviso de Privacidad</a>
+      <a class="footer-contact" href="${baseUrl}contact/">Contacto</a>
     </div>
     <a class="footer-button" href="https://discord.gg/9EdFnERsxF" target="_blank" rel="noopener noreferrer">Discord</a>
   </div>
 </footer>
 `
 
-const navToggle = document.querySelector('.nav-toggle');
-const navLinks = document.querySelector('.nav-links');
+  const navToggle = document.querySelector('.nav-toggle');
+  const navLinks = document.querySelector('.nav-links');
 
-navToggle.addEventListener('click', () => {
-  const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
-  navToggle.setAttribute('aria-expanded', String(!isExpanded));
-  navToggle.setAttribute('aria-label', isExpanded ? 'Abrir menú' : 'Cerrar menú');
-  navLinks.classList.toggle('is-open', !isExpanded);
-});
+  navToggle.addEventListener('click', () => {
+    const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!isExpanded));
+    navToggle.setAttribute('aria-label', isExpanded ? 'Abrir menú' : 'Cerrar menú');
+    navLinks.classList.toggle('is-open', !isExpanded);
+  });
 
-navLinks.querySelectorAll('a').forEach((link) => {
-  link.addEventListener('click', () => {
-    navToggle.setAttribute('aria-expanded', 'false');
-    navToggle.setAttribute('aria-label', 'Abrir menú');
-    navLinks.classList.remove('is-open');
+  navLinks.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.setAttribute('aria-label', 'Abrir menú');
+      navLinks.classList.remove('is-open');
+    });
   });
-});
 
-const targetCards = document.querySelectorAll('.card, .member');
-targetCards.forEach(card => {
-  card.addEventListener('mousemove', (e) => {
-    const rect = card.getBoundingClientRect();
-    const x = (e.clientX - rect.left) / rect.width - 0.5;
-    const y = (e.clientY - rect.top) / rect.height - 0.5;
-    const intensity = 20;
-    const rotateX = (-y * intensity).toFixed(2);
-    const rotateY = (x * intensity).toFixed(2);
-    card.style.transform = `scale(1.03) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+  const targetCards = document.querySelectorAll('.card, .member');
+  targetCards.forEach(card => {
+    card.addEventListener('mousemove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      const intensity = 20;
+      const rotateX = (-y * intensity).toFixed(2);
+      const rotateY = (x * intensity).toFixed(2);
+      card.style.transform = `scale(1.03) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+    });
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = 'scale(1) rotateX(0deg) rotateY(0deg)';
+    });
   });
-  card.addEventListener('mouseleave', () => {
-    card.style.transform = 'scale(1) rotateX(0deg) rotateY(0deg)';
-  });
-});
+}

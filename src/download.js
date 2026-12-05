@@ -1,10 +1,12 @@
 import './style.css'
 import './waterEffect.js'
 
+const homeUrl = import.meta.env.BASE_URL
+
 document.querySelector('#app').innerHTML = `
 
 <div class = "Ldownload">
-    <a href="./" style="color: var(--accent); text-decoration: none; font-size: 15px; font-family: var(--mono);">
+    <a href="${homeUrl}" style="color: var(--accent); text-decoration: none; font-size: 15px; font-family: var(--mono);">
          ← Volver al inicio
     </a>
 

@@ -7,8 +7,10 @@ export default defineConfig({
         rollupOptions: {
             input: {
                 main: 'index.html',
-                download: 'download.html',
-                tos: 'tos.html',
+                download: 'download/index.html',
+                privacy: 'privacy/index.html',
+                notFound: '404.html',
+                easterEgg: 'bruh/index.html'
             },
             output: {
                 entryFileNames: 'js/[name].js',
