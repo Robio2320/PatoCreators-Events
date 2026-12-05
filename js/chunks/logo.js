@@ -1,0 +1,1 @@
+var e=`/PatoCreators-Events/assets/logo.png`;export{e as t};

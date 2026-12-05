@@ -1,7 +1,7 @@
-import"./chunks/waterEffect.js";document.querySelector(`#app`).innerHTML=`
+import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";var e=`/PatoCreators-Events/`;document.querySelector(`#app`).innerHTML=`
 
 <div class = "Ldownload">
-    <a href="./" style="color: var(--accent); text-decoration: none; font-size: 15px; font-family: var(--mono);">
+    <a href="${e}" style="color: var(--accent); text-decoration: none; font-size: 15px; font-family: var(--mono);">
          ← Volver al inicio
     </a>
 

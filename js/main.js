@@ -1,7 +1,8 @@
-import"./chunks/waterEffect.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`/PatoCreators-Events/assets/logo.png`,n=`/PatoCreators-Events/assets/nuujaSeal.gif`,r=`/PatoCreators-Events/assets/darknessSeal.gif`,i=`/PatoCreators-Events/assets/koroblesSeal.gif`,a=`/PatoCreators-Events/assets/CokeSeal.gif`;document.querySelector(`#app`).innerHTML=`
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["js/chunks/not-found.js","js/chunks/not-found2.js","js/chunks/waterEffect.js","css/waterEffect.css","js/chunks/logo.js"])))=>i.map(i=>d[i]);
+import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";import{t as e}from"./chunks/logo.js";var t=`/PatoCreators-Events/assets/pato.png`,n=`/PatoCreators-Events/assets/nuujaSeal.gif`,r=`/PatoCreators-Events/assets/darknessSeal.gif`,i=`/PatoCreators-Events/assets/koroblesSeal.gif`,a=`/PatoCreators-Events/assets/CokeSeal.gif`,o=`modulepreload`,s=function(e){return`/PatoCreators-Events/`+e},c={},l={},u=function(e){return e.pathname.endsWith(`.css`)},d=function(e,t,n){if(t in e)return e[t];let r=n();if(!r){e[t]=void 0;return}let i=r.then(()=>{e[t]=void 0},n=>{throw delete e[t],n});return e[t]=i,i},f=function(e,t,n){let r=Promise.resolve();if(t&&t.length>0){let e,i=document.querySelector(`meta[property=csp-nonce]`),a=i?.nonce||i?.getAttribute(`nonce`);function f(e){return Promise.all(e.map(e=>Promise.resolve(e).then(e=>({status:`fulfilled`,value:e}),e=>({status:`rejected`,reason:e}))))}function p(e){return import.meta.resolve?new URL(import.meta.resolve(e)):new URL(e,import.meta.url)}r=f(t.map(t=>{t=s(t,n);let r=p(t),i=u(r);return d(c,r.href,()=>{if(e===void 0){e={all:new Set,styles:new Set};let t=document.getElementsByTagName(`link`);for(let n=t.length-1;n>=0;n--){let r=t[n];e.all.add(r.href),r.rel===`stylesheet`&&e.styles.add(r.href)}}let t=i?e.styles:e.all,n=i?l[r.href]:void 0;if(!n&&t.has(r.href))return;let s=document.createElement(`link`);if(s.rel=i?`stylesheet`:o,i||(s.as=`script`),s.crossOrigin=``,s.href=r.href,a&&s.setAttribute(`nonce`,a),n&&delete l[r.href],n?.isConnected?n.replaceWith(s):document.head.appendChild(s),i)return new Promise((e,t)=>{let n=i=>{s.removeEventListener(`load`,n),s.removeEventListener(`error`,n),i.type===`error`?(l[r.href]=s,t(Error(`Unable to preload CSS for ${r}`))):e(i)};s.addEventListener(`load`,n),s.addEventListener(`error`,n)})})}).filter(e=>e!==void 0))}function i(e){let t=new Event(`vite:preloadError`,{cancelable:!0});if(t.payload=e,window.dispatchEvent(t),!t.defaultPrevented)throw e}return r.then(t=>{for(let e of t||[])e.status===`rejected`&&i(e.reason);return e().catch(i)})},p=`/PatoCreators-Events/`,m=new URL(`/PatoCreators-Events/`,window.location.origin).pathname,h=window.location.pathname.replace(/\/$/,``)||`/`,g=m.replace(/\/$/,``)||`/`;if(h!==`/`&&h!==g&&h!==`${g}/index.html`)await f(()=>import(`./chunks/not-found.js`),__vite__mapDeps([0,1,2,3,4]));else{document.querySelector(`#app`).innerHTML=`
 <section id="pato">
   <div class="hero">
-    <img src="${t}" class="logo">
+    <img src="${e}" class="logo">
   </div>
 
   <div>
@@ -15,7 +16,7 @@ import"./chunks/waterEffect.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`
   <div class="cards-container">
     <div class="card">
       <!-- <div class="card-image">
-        <!-- <img src= "${t}" alt=""> 
+        <!-- <img src= "${e}" alt=""> 
       </div> -->
       <div class="card-content">
         <h3>Eventos</h3>
@@ -124,7 +125,7 @@ import"./chunks/waterEffect.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`
 <nav class="navbar">
 <div class="nav-container">
 <a href="#" class="nav-logo">
-<img src="${e}" class="base" width="40" height="40">
+<img src="${t}" class="base" width="40" height="40">
 <span>PatoCreators</span>
 </a>
 
@@ -137,7 +138,7 @@ import"./chunks/waterEffect.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`
 <!-- <li><a href="#recomendations">Recomendaciones</a></li> -->
 <li><a href="#colabs">Colaboradores</a></li>
 
-<li><a href="download.html" class="nav-special">Descarga</a></li>
+<li><a href="${p}download/" class="nav-special">Descarga</a></li>
 </ul>
 
 </div>
@@ -146,11 +147,11 @@ import"./chunks/waterEffect.js";var e=`/PatoCreators-Events/assets/pato.png`,t=`
 <footer id="footer-site">
   <div class="footer-content-l">
     <div class="footer-brand">
-      <img src="${t}" class="base" height="75px" alt="PatoCreators">
-      <a class="footer-tos" href="tos.html">Terms Of Service</a>
-     <!-- <a class="footer-contact" href="">Contacto</a> -->
+      <img src="${e}" class="base" height="75px" alt="PatoCreators">
+      <a class="footer-privacy" href="${p}privacy/">Aviso de Privacidad</a>
+      <a class="footer-contact" href="${p}contact/">Contacto</a>
     </div>
     <a class="footer-button" href="https://discord.gg/9EdFnERsxF" target="_blank" rel="noopener noreferrer">Discord</a>
   </div>
 </footer>
-`;var o=document.querySelector(`.nav-toggle`),s=document.querySelector(`.nav-links`);o.addEventListener(`click`,()=>{let e=o.getAttribute(`aria-expanded`)===`true`;o.setAttribute(`aria-expanded`,String(!e)),o.setAttribute(`aria-label`,e?`Abrir menú`:`Cerrar menú`),s.classList.toggle(`is-open`,!e)}),s.querySelectorAll(`a`).forEach(e=>{e.addEventListener(`click`,()=>{o.setAttribute(`aria-expanded`,`false`),o.setAttribute(`aria-label`,`Abrir menú`),s.classList.remove(`is-open`)})}),document.querySelectorAll(`.card, .member`).forEach(e=>{e.addEventListener(`mousemove`,t=>{let n=e.getBoundingClientRect(),r=(t.clientX-n.left)/n.width-.5,i=(-((t.clientY-n.top)/n.height-.5)*20).toFixed(2),a=(r*20).toFixed(2);e.style.transform=`scale(1.03) rotateX(${i}deg) rotateY(${a}deg)`}),e.addEventListener(`mouseleave`,()=>{e.style.transform=`scale(1) rotateX(0deg) rotateY(0deg)`})});
+`;let o=document.querySelector(`.nav-toggle`),s=document.querySelector(`.nav-links`);o.addEventListener(`click`,()=>{let e=o.getAttribute(`aria-expanded`)===`true`;o.setAttribute(`aria-expanded`,String(!e)),o.setAttribute(`aria-label`,e?`Abrir menú`:`Cerrar menú`),s.classList.toggle(`is-open`,!e)}),s.querySelectorAll(`a`).forEach(e=>{e.addEventListener(`click`,()=>{o.setAttribute(`aria-expanded`,`false`),o.setAttribute(`aria-label`,`Abrir menú`),s.classList.remove(`is-open`)})}),document.querySelectorAll(`.card, .member`).forEach(e=>{e.addEventListener(`mousemove`,t=>{let n=e.getBoundingClientRect(),r=(t.clientX-n.left)/n.width-.5,i=(-((t.clientY-n.top)/n.height-.5)*20).toFixed(2),a=(r*20).toFixed(2);e.style.transform=`scale(1.03) rotateX(${i}deg) rotateY(${a}deg)`}),e.addEventListener(`mouseleave`,()=>{e.style.transform=`scale(1) rotateX(0deg) rotateY(0deg)`})})}
