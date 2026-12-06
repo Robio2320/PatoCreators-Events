@@ -14,7 +14,11 @@ import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";var e
         <p>La pagina ya esta quedando fachera, aun no nos pagan, pero valdra la pena</p>
         <p>Pd. Robio me dijo que agregara esto como easter egg XD</p>
 
-        <div id="spacer"></div>
+        <div id="spacer-s"></div>
+
+        <h2>Sabado, 05/12/2026</h2>
+        <p>11AM: Pedi mi teclado Corne :D</p>
+        <p>8PM: Ya enviaron mi Corne Bv</p>
 
     </section>
 
