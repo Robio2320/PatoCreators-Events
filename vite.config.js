@@ -9,6 +9,7 @@ export default defineConfig({
                 main: 'index.html',
                 download: 'download/index.html',
                 privacy: 'privacy/index.html',
+                tos: 'tos/index.html',
                 notFound: '404.html',
                 easterEgg: 'bruh/index.html',
                 contact: "contact/index.html"
