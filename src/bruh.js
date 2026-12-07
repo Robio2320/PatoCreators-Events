@@ -11,7 +11,7 @@ document.querySelector('#app').innerHTML = `
     </a>
 
     <h1 style="margin-top: 20px;">Diario de Kruma</h1>
-    <p style="color: var(--text); font-size: 14px; margin-bottom: 40px;">Última actualización: Noviembre 2026</p>
+    <p style="color: var(--text); font-size: 14px; margin-bottom: 40px;">Última actualización: Diciembre 2026</p>
 
     <section style="margin-bottom: 32px;">
 
@@ -24,6 +24,18 @@ document.querySelector('#app').innerHTML = `
         <h2>Sabado, 05/12/2026</h2>
         <p>11AM: Pedi mi teclado Corne :D</p>
         <p>8PM: Ya enviaron mi Corne Bv</p>
+
+        <div id="spacer-s"></div>
+
+        <h2>Domingo, 06/12/2026</h2>
+        <p>Hoy fue mi primer dia tomando un Uber :D</p>
+        <p>Nada interesante el resto del dia XD</p>
+
+        <div id="spacer-s"></div>
+
+        <h2>Lunes, 07/12/2026</h2>
+        <p>10AM: Mi Corne ya esta a punto de empezar el vieje</p>
+        <p>1:22PM: llegue a nivel 100 en osu! Bv</p
 
     </section>
 
