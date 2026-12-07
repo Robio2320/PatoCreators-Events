@@ -29,7 +29,7 @@ import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";var e
         <div id="spacer-s"></div>
 
         <h2>Lunes, 07/12/2026</h2>
-        <p>10AM: Mi Corne ya esta a punto de empezar el vieje</p>
+        <p>10AM: Mi Corne ya esta a punto de empezar el viaje</p>
         <p>1:22PM: llegue a nivel 100 en osu! Bv</p
 
     </section>
