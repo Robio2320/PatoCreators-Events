@@ -164,14 +164,14 @@ if (!isHome) {
 
 </div>
 </nav>
-
 <footer id="footer-site">
-  <div class="footer-content-l">
-    <div class="footer-brand">
-      <img src="${logoImg}" class="base" height="75px" alt="PatoCreators">
-      <a class="footer-privacy" href="${baseUrl}privacy/">Aviso de Privacidad</a>
-      <a class="footer-privacy" href="${baseUrl}tos/">Términos de Servicio</a>
-      <a class="footer-contact" href="${baseUrl}contact/">Contacto</a>
+<div class="footer-content-l">
+<div class="footer-brand">
+<img src="${logoImg}" class="base" height="75px" alt="PatoCreators">
+<!-- <a class="footer-special" href="${baseUrl}privacy/">Aviso de Privacidad</a>
+<a class="footer-special" href="${baseUrl}tos/">Términos de Servicio</a>
+<a class="footer-special" href="${baseUrl}contact/">Contacto</a> -->
+Esta pagina esta en desarrollo y puede sufrir cambios
     </div>
     <a class="footer-button" href="https://discord.gg/9EdFnERsxF" target="_blank" rel="noopener noreferrer">Discord</a>
   </div>

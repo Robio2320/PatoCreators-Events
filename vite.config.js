@@ -13,7 +13,6 @@ export default defineConfig({
                 notFound: '404.html',
                 easterEgg: 'bruh/index.html',
                 contact: "contact/index.html",
-                appId: ".well-know/microsoft-identity-association.json"
             },
             output: {
                 entryFileNames: 'js/[name].js',

@@ -573,25 +573,14 @@ ul {
   gap: 10px;
 }
 
-.footer-privacy {
+.footer-special {
   color: var(--text);
   text-decoration: none;
   font-size: 15px;
   transition: color 0.2s;
 }
 
-.footer-privacy:hover {
-  color: var(--accent);
-}
-
-.footer-contact {
-  color: var(--text);
-  text-decoration: none;
-  font-size: 15px;
-  transition: color 0.2s;
-}
-
-.footer-contact:hover {
+.footer-special:hover {
   color: var(--accent);
 }
 

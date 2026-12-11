@@ -16,8 +16,8 @@ document.querySelector('#app').innerHTML = `
         <p style="color: var(--text); font-size: 14px; margin-bottom: 40px;"></p>
 
         <section style="margin-bottom: 32px;">
-            <h2>cuack cuack cuack cuack cuack</h2>
-            <p style="color: var(--text);">cuack cuack cuack...</p>
+           <!-- <h2>cuack cuack cuack cuack cuack</h2>
+            <p style="color: var(--text);">cuack cuack cuack...</p> -->
         </section>
     </div>
 
@@ -39,8 +39,8 @@ document.querySelector('#app').innerHTML = `
         </div>
 
         <section style="margin-bottom: 32px;">
-            <h2>cuack cuack cuack cuack cuack</h2>
-            <p style="color: var(--text);">cuack cuack cuack...</p>
+            <!-- <h2>cuack cuack cuack cuack cuack</h2>
+            <p style="color: var(--text);">cuack cuack cuack...</p> -->
         </section>
 
         <div class="card">
