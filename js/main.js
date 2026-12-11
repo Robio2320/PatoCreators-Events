@@ -143,14 +143,14 @@ import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";impor
 
 </div>
 </nav>
-
 <footer id="footer-site">
-  <div class="footer-content-l">
-    <div class="footer-brand">
-      <img src="${e}" class="base" height="75px" alt="PatoCreators">
-      <a class="footer-privacy" href="${p}privacy/">Aviso de Privacidad</a>
-      <a class="footer-privacy" href="${p}tos/">Términos de Servicio</a>
-      <a class="footer-contact" href="${p}contact/">Contacto</a>
+<div class="footer-content-l">
+<div class="footer-brand">
+<img src="${e}" class="base" height="75px" alt="PatoCreators">
+<!-- <a class="footer-special" href="${p}privacy/">Aviso de Privacidad</a>
+<a class="footer-special" href="${p}tos/">Términos de Servicio</a>
+<a class="footer-special" href="${p}contact/">Contacto</a> -->
+Esta pagina esta en desarrollo y puede sufrir cambios
     </div>
     <a class="footer-button" href="https://discord.gg/9EdFnERsxF" target="_blank" rel="noopener noreferrer">Discord</a>
   </div>
