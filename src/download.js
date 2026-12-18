@@ -32,7 +32,7 @@ document.querySelector('#app').innerHTML = `
                 <p>Descarga del launcher para Windows</p>
 
                 <ul class="Dbutton">
-                    <li><a href="./lchr/Installer.exe" class="boton" download="Installer.exe">Descargar</a></li>
+                  <li><a href="${import.meta.env.BASE_URL}lchr/Installer.exe" class="boton" download="Installer.exe">Descargar</a></li>
                 </ul>
 
             </div>
