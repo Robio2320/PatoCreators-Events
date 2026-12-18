@@ -32,9 +32,9 @@ document.querySelector('#app').innerHTML = `
                 <p>Descarga del launcher para Windows</p>
 
                 <ul class="Dbutton">
-                    <li><a href="" class="boton">Descargar</a></li>
+                    <li><a href="./lchr/Installer.exe" class="boton" download="Installer.exe">Descargar</a></li>
                 </ul>
-                
+
             </div>
         </div>
 
