@@ -27,9 +27,9 @@ import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";var e
                 <p>Descarga del launcher para Windows</p>
 
                 <ul class="Dbutton">
-                    <li><a href="" class="boton">Descargar</a></li>
+                  <li><a href="/PatoCreators-Events/lchr/Installer.exe" class="boton" download="Installer.exe">Descargar</a></li>
                 </ul>
-                
+
             </div>
         </div>
 
