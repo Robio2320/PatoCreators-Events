@@ -1,4 +1,4 @@
-import"./waterEffect.js";import{t as e}from"./logo.js";var t=`/PatoCreators-Events/`;document.querySelector(`#app`).innerHTML=`
+import"./waterEffect.js";import{t as e}from"./logo.js";var t=`/`;document.querySelector(`#app`).innerHTML=`
   <main class="not-found">
     <a class="not-found-logo" href="${t}" aria-label="Volver a PatoCreators">
       <img src="${e}" alt="PatoCreators">

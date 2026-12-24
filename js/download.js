@@ -1,4 +1,4 @@
-import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";var e=`/PatoCreators-Events/`;document.querySelector(`#app`).innerHTML=`
+import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";var e=`/`;document.querySelector(`#app`).innerHTML=`
 
 <div class = "Ldownload">
     <a href="${e}" style="color: var(--accent); text-decoration: none; font-size: 15px; font-family: var(--mono);">
@@ -27,7 +27,7 @@ import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";var e
                 <p>Descarga del launcher para Windows</p>
 
                 <ul class="Dbutton">
-                  <li><a href="/PatoCreators-Events/lchr/Installer.exe" class="boton" download="Installer.exe">Descargar</a></li>
+                  <li><a href="/lchr/Installer.exe" class="boton" download="Installer.exe">Descargar</a></li>
                 </ul>
 
             </div>
