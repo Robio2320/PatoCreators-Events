@@ -37,6 +37,8 @@ document.querySelector('#app').innerHTML = `
         <p>10AM: Mi Corne ya esta a punto de empezar el viaje</p>
         <p>1:22PM: llegue a nivel 100 en osu! Bv</p
 
+        <div id="spacer-s"></div>
+
         <h2>Miercoles, 23/12/2026</h2>
         <p>10PM: PATOCREATORS POR FIN ESTA EN LINEAAA</p>
         <p>y que chingue su cola robio</p>
