@@ -30,7 +30,7 @@ import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";var e
 
         <h2>Lunes, 07/12/2026</h2>
         <p>10AM: Mi Corne ya esta a punto de empezar el viaje</p>
-        <p>1:22PM: llegue a nivel 100 en osu! Bv</p
+        <p>1:22PM: llegue a nivel 100 en osu! Bv</p>
 
         <div id="spacer-s"></div>
 
@@ -38,7 +38,7 @@ import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";var e
         <p>10PM: PATOCREATORS POR FIN ESTA EN LINEAAA</p>
         <p>y que chingue su cola robio</p>
 
-        </section>
+    </section>
 
     <a href="" style="color: var(--accent); text-decoration: none; font-size: 15px; font-family: var(--mono);">
         ↑ Volver arriba
