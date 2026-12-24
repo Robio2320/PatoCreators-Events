@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-    base: '/PatoCreators-Events/',
+    base: '/',
     build: {
         emptyOutDir: true,
         rollupOptions: {
