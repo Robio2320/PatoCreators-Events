@@ -38,7 +38,7 @@ import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";var e
                 <p>Descarga del launcher para Linux</p>
 
                <ul class="Dbutton">
-                  <li><a href="/lchr/Installer.exe" class="boton" download="PatoLauncher-x86_64.AppImage">Descargar</a></li>
+                  <li><a href="/lchr/PatoLauncher-x86_64.AppImage" class="boton" download="PatoLauncher-x86_64.AppImage">Descargar</a></li>
                 </ul>
 
             </div>
