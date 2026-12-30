@@ -19,9 +19,7 @@ import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";var e
     <div class="download">
 
         <div class="card">
-            <div class="card-image">
-                <img src="" alt="">
-            </div>
+
             <div class="card-content">
                 <h3>PatoLauncher Windows x64</h3>
                 <p>Descarga del launcher para Windows</p>
@@ -32,19 +30,17 @@ import"./chunks/modulepreload-polyfill.js";import"./chunks/waterEffect.js";var e
 
             </div>
         </div>
-
-        <section style="margin-bottom: 32px;">
-            <!-- <h2>cuack cuack cuack cuack cuack</h2>
-            <p style="color: var(--text);">cuack cuack cuack...</p> -->
-        </section>
-
+        <div id="spacer-s"></div> <!-- espaciador XD -->
         <div class="card">
-            <div class="card-image">
-                <img src="" alt="">
-            </div>
+
             <div class="card-content">
-                <h3>PatoLauncher Linux</h3>
-                <p>Proximamente...</p>
+                <h3>PatoLauncher Linux x86_64</h3>
+                <p>Descarga del launcher para Linux</p>
+
+               <ul class="Dbutton">
+                  <li><a href="/lchr/Installer.exe" class="boton" download="PatoLauncher-x86_64.AppImage">Descargar</a></li>
+                </ul>
+
             </div>
         </div>
 
