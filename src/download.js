@@ -43,7 +43,7 @@ document.querySelector('#app').innerHTML = `
                 <p>Descarga del launcher para Linux</p>
 
                <ul class="Dbutton">
-                  <li><a href="${import.meta.env.BASE_URL}lchr/Installer.exe" class="boton" download="PatoLauncher-x86_64.AppImage">Descargar</a></li>
+                  <li><a href="${import.meta.env.BASE_URL}lchr/PatoLauncher-x86_64.AppImage" class="boton" download="PatoLauncher-x86_64.AppImage">Descargar</a></li>
                 </ul>
 
             </div>
