@@ -11,7 +11,7 @@ document.querySelector('#app').innerHTML = `
     </a>
 
     <h1 style="margin-top: 20px;">Contacto</h1>
-    
+
     <p style="color: var(--text-h); font-size: 14px; margin-bottom: 40px;">Te ofrecemos nuestros contactos de cada área de PatoCreators</p>
 
     <section style="margin-bottom: 32px;">
